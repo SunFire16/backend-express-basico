@@ -4,7 +4,7 @@ const app = express();
 const PORT = process.env.PORT || 3000;
 
 app.get('/', (req, res) => {
-  res.send('✅ Backend con Node.js y Express funcionando. ¡Hola, UPN!');
+  res.send('Backend con Node.js y Express funcionando.');
 });
 
 app.get('/health', (req, res) => {
